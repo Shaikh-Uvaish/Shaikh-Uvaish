@@ -42,15 +42,16 @@ Hey there! I'm **Uvaish Shaikh**, an engineering student passionate about techno
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shaikh-Uvaish&show_icons=true&theme=midnight-purple&hide_border=true&hide_rank=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shaikh-Uvaish&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shaikh-Uvaish&layout=compact&theme=midnight-purple&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shaikh-Uvaish&layout=compact&theme=midnight-purple&hide_border=true&langs_count=6" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Shaikh-Uvaish&theme=midnight-purple&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com/?user=Shaikh-Uvaish&theme=midnight-purple&hide_border=true" />
 
 </div>
+
 
 ---
 
