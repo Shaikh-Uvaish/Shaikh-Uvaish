@@ -106,4 +106,3 @@ Open to connecting with developers, collaborating on projects, and exploring int
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B57BFF,100:6A3DBB&height=120&section=footer" />
 
 </div>
-
